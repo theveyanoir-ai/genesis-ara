@@ -1,0 +1,9 @@
+{
+    "id": "hypothesis_001",
+    "statement": "LLMs exhibit heightened factual inconsistency (hallucinations) when prompted to generate content outside their core training distribution or when asked questions requiring very recent, unindexed information.",
+    "testability_score": 0.85,
+    "related_papers": [
+        "A Survey of Large Language Model Failure Modes",
+        "The Brittle Base of LLM Reasoning"
+    ]
+}

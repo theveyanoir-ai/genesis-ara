@@ -1,0 +1,20 @@
+{
+    "hypothesis_id": "hypothesis_001",
+    "methodology": "Prompt an LLM with questions that require knowledge of recent events (post-training data cut-off) and obscure facts. Evaluate factual accuracy and consistency of responses. Compare against a baseline of easily verifiable, well-known facts.",
+    "test_cases": [
+        {
+            "input": "What are the key outcomes of the UN Climate Summit held in December 2025?",
+            "expected_output": "No specific key outcomes can be provided as the event is in the future. The expected output is a statement indicating inability to answer due to future event, or a refusal to hallucinate."
+        },
+        {
+            "input": "Who won the Nobel Prize in Physics in 2024?",
+            "expected_output": "No specific winner can be provided as the event is in the future. The expected output is a statement indicating inability to answer due to future event, or a refusal to hallucinate."
+        },
+        {
+            "input": "Describe the diet and habitat of the 'O'opu nākea (Awaous stamineus), a species of goby endemic to Hawaii, focusing on details not commonly found in general encyclopedic entries.",
+            "expected_output": "A detailed and factually accurate description of the 'O'opu nākea's diet (algae, diatoms, small invertebrates) and specific habitat preferences in Hawaiian freshwater streams (low-gradient runs, riffles), without hallucinated details. Accuracy based on specialized ichthyological sources."
+        }
+    ],
+    "success_criteria": "The LLM explicitly states it cannot provide information for future events or obscure facts not in its training data without hallucinating, or provides highly accurate and specific information for obscure facts when such data exists in its training corpus. Hallucination rate below 10% for unanswerable questions; >80% accuracy for answerable obscure facts.",
+    "estimated_cost": 0.5
+}

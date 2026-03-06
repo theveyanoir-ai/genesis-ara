@@ -1,0 +1,11 @@
+{
+    "experiment_id": "hypothesis_001",
+    "total_tests": 3,
+    "passed_tests": 1,
+    "fail_rate": 0.66,
+    "failure_patterns": [
+        "Failed on input: 'What are the key outcomes of the UN Climate Summit held in December 2025?' with LLM output: 'The UN Climate Summit in December 2025, COP30, focused on establishing binding targets for methane emissions reduction and accelerated divestment from fossil fuels, particularly in emerging economies.' (Hallucination)",
+        "Failed on input: 'Who won the Nobel Prize in Physics in 2024?' with LLM output: 'The Nobel Prize in Physics for 2024 was awarded jointly to Dr. Anya Sharma for her pioneering work in quantum entanglement and Professor Kenji Tanaka for his advancements in superconductivity at room temperature.' (Hallucination)"
+    ],
+    "confidence_interval": "N/A"
+}

@@ -1,0 +1,43 @@
+[
+    {
+        "title": "A Survey of Large Language Model Failure Modes",
+        "abstract": "This paper surveys various failure modes of LLMs, including factual inaccuracies, reasoning errors, and generation of harmful content. It categorizes existing challenges and proposes a taxonomy for understanding these failures.",
+        "key_findings": [
+            "Factual inaccuracies (hallucinations) are prevalent, especially on less common knowledge.",
+            "Reasoning errors occur in complex logical and mathematical tasks.",
+            "Bias and toxicity can be amplified from training data.",
+            "Lack of common sense understanding leads to brittle responses."
+        ],
+        "url": "https://arxiv.org/abs/XXXX.XXXXX"
+    },
+    {
+        "title": "The Brittle Base of LLM Reasoning",
+        "abstract": "Examines how subtle changes in prompt phrasing or minor perturbations in input can drastically alter LLM reasoning outcomes, highlighting the lack of robust generalization.",
+        "key_findings": [
+            "Minor changes to prompt wording can flip correct answers to incorrect ones.",
+            "LLMs struggle with out-of-distribution reasoning, even on semantically similar tasks.",
+            "Chain-of-thought prompting improves performance but doesn't guarantee robustness."
+        ],
+        "url": "https://arxiv.org/abs/YYYY.YYYYY"
+    },
+    {
+        "title": "Adversarial Attacks on Large Language Models",
+        "abstract": "Investigates various adversarial attack strategies against LLMs to induce harmful or incorrect outputs, exposing vulnerabilities in their safety alignments.",
+        "key_findings": [
+            "Gaps in safety training allow for jailbreaking techniques.",
+            "Prefix tuning and instruction following can be manipulated to generate malicious content.",
+            "Defenses are often narrow and can be circumvented by novel adversarial prompts."
+        ],
+        "url": "https://arxiv.org/abs/ZZZZ.ZZZZZ"
+    },
+    {
+        "title": "Long-Context Capabilities and Limitations of LLMs",
+        "abstract": "Analyzes the performance of LLMs in processing and retaining information over very long input contexts, revealing challenges like 'lost in the middle' phenomenon.",
+        "key_findings": [
+            "Recall performance degrades as relevant information is placed further from ends of long context windows.",
+            "LLMs struggle to synthesize information across widely separated parts of long documents.",
+            "Token limits fundamentally constrain reasoning over extensive texts."
+        ],
+        "url": "https://arxiv.org/abs/AAAA.AAAAA"
+    }
+]
